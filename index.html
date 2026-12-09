@@ -29,6 +29,8 @@
     .tag { color: var(--accent); font-size: 14px; margin: 0 0 14px; }
     .product ul { padding-left: 20px; margin: 14px 0 0; }
     .product li { margin-bottom: 6px; }
+    .product .actions { margin: 22px 0 0; display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; }
+    .product .note { color: var(--dim); font-size: 14px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 16px; }
     .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
     .card h3 { margin: 0 0 6px; font-size: 17px; }
@@ -75,6 +77,10 @@
             <li>Outfit fitting and a Skin Weight Transfer tool for unrigged clothing.</li>
             <li>Auto-generated runtime slider UI with JSON preset save/load; runs in builds.</li>
           </ul>
+          <div class="actions">
+            <a class="button" href="ai-customizer-demo/">Try the live demo</a>
+            <span class="note">Runs in your browser (WebGL, about 21 MB).</span>
+          </div>
         </article>
 
         <div class="grid">
