@@ -35,11 +35,20 @@
     .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
     .card h3 { margin: 0 0 6px; font-size: 17px; }
     .card p { margin: 0; color: var(--dim); font-size: 15px; }
+    .update { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 26px 28px; }
+    .update .date { color: var(--accent); font-size: 14px; margin: 0 0 6px; }
+    .update h3 { margin: 0 0 10px; font-size: 21px; line-height: 1.35; }
+    .update ul { padding-left: 20px; margin: 14px 0 0; }
+    .update li { margin-bottom: 6px; }
+    .update .actions { margin: 20px 0 0; display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; }
+    .update .note { color: var(--dim); font-size: 14px; }
     .contact { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 28px; }
     .contact p { margin: 0 0 10px; }
     .email { font-size: 20px; font-weight: 600; }
     footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--dim); font-size: 14px; }
+    nav a { white-space: nowrap; }
     @media (max-width: 720px) { .hero h1 { font-size: 30px; } nav a { margin-left: 14px; } }
+    @media (max-width: 520px) { header .wrap { flex-wrap: wrap; height: auto; padding-top: 14px; padding-bottom: 12px; row-gap: 6px; } nav { width: 100%; } nav a { margin: 0 16px 0 0; } }
   </style>
 </head>
 <body>
@@ -47,6 +56,7 @@
     <div class="wrap">
       <a class="brand" href="#top">pkyappapk<span>.</span></a>
       <nav>
+        <a href="#updates">Updates</a>
         <a href="#products">Products</a>
         <a href="#services">What we do</a>
         <a href="#contact">Contact</a>
@@ -60,6 +70,30 @@
       <p>pkyappapk develops and distributes mobile games, web games and the software that game projects need: Unity editor tools, runtime systems and content pipelines written in C#.</p>
       <a class="button" href="#contact">Get in touch</a>
     </div>
+
+    <section id="updates">
+      <div class="wrap">
+        <h2>Updates</h2>
+        <p class="lead">News and release notes for our tools.</p>
+
+        <article class="update">
+          <p class="date">December 9, 2026 · Version 1.1</p>
+          <h3>AI Customizer 1.1: detail controls, procedural shapes and a themed in-game UI</h3>
+          <p>The biggest update since launch. Sliders now reach every part of the body, shapes that bones cannot make are generated automatically, and players get a complete customization panel you can restyle with one asset.</p>
+          <ul>
+            <li><strong>Detail controls</strong> - change the length, width and depth of bones separately and move bones (eye spacing, clavicle height). Child bones keep their size and the feet stay on the ground.</li>
+            <li><strong>Morph groups</strong> - master sliders that move many controls at once; author your own.</li>
+            <li><strong>Procedural shapes</strong> - breasts and pecs, belly fat, abs, glutes, hips and clavicle hollows, plus nose, mouth and eye shapes, generated as blend shapes. Equipped clothing follows them too.</li>
+            <li><strong>Themed runtime UI</strong> - category tabs, an All / Male / Female switch, Random, Reset, Undo / Redo, presets and save slots. One theme asset sets colors, font and shapes; three example themes are included.</li>
+            <li><strong>5 languages</strong> - English, Korean, Japanese, Chinese and Spanish, with a Text Table for your own text.</li>
+          </ul>
+          <p class="note" style="margin:14px 0 0">Projects made with 1.0 keep working: existing prefabs, presets and UI scenes load unchanged. Version 1.1 comes to the Unity Asset Store after Unity's review.</p>
+          <div class="actions">
+            <a class="button" href="ai-customizer-demo/">Try the 1.1 demo</a>
+          </div>
+        </article>
+      </div>
+    </section>
 
     <section id="products">
       <div class="wrap">
