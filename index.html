@@ -49,6 +49,7 @@
     nav a { white-space: nowrap; }
     @media (max-width: 720px) { .hero h1 { font-size: 30px; } nav a { margin-left: 14px; } }
     @media (max-width: 520px) { header .wrap { flex-wrap: wrap; height: auto; padding-top: 14px; padding-bottom: 12px; row-gap: 6px; } nav { width: 100%; } nav a { margin: 0 16px 0 0; } }
+    code { font-size: .92em; overflow-wrap: anywhere; }
   </style>
 </head>
 <body>
@@ -76,9 +77,21 @@
         <h2>Updates</h2>
         <p class="lead">News and release notes for our tools.</p>
 
+        <article class="update" style="margin-bottom:16px">
+          <p class="date">December 28, 2026 · Version 1.2</p>
+          <h3>AI Customizer is now BodyMorph</h3>
+          <p>Same tool, same features, a name that says what it does: BodyMorph is a lightweight body customizer written in pure C#. It works on the skeleton and skin weights your character already has and needs no external models or runtimes.</p>
+          <ul>
+            <li>Existing owners get the update under the same Asset Store package.</li>
+            <li>The folder, namespaces and menus are now called <strong>BodyMorph</strong>. Before you import 1.2 into a project that has 1.1: rename <code>Assets/AI_Customizer</code> and the <code>Resources/AI_Customizer</code> folder inside it to <code>BodyMorph</code> in the Unity Project window, delete <code>MasterAIAssetCustomizer.cs</code> and <code>AICustomizerMenu.cs</code> in its <code>Editor</code> folder, then import and change <code>using AICustomizer</code> to <code>using BodyMorph</code> in your own scripts.</li>
+            <li>Prefabs, scenes and the presets your players saved keep working.</li>
+          </ul>
+          <p class="note" style="margin:14px 0 0">Until Unity has reviewed version 1.2, the Asset Store still shows the old name, AI Customizer.</p>
+        </article>
+
         <article class="update">
           <p class="date">December 9, 2026 · Version 1.1</p>
-          <h3>AI Customizer 1.1: detail controls, procedural shapes and a themed in-game UI</h3>
+          <h3>Version 1.1: detail controls, procedural shapes and a themed in-game UI</h3>
           <p>The biggest update since launch. Sliders now reach every part of the body, shapes that bones cannot make are generated automatically, and players get a complete customization panel you can restyle with one asset.</p>
           <ul>
             <li><strong>Detail controls</strong> - change the length, width and depth of bones separately and move bones (eye spacing, clavicle height). Child bones keep their size and the feet stay on the ground.</li>
@@ -87,9 +100,9 @@
             <li><strong>Themed runtime UI</strong> - category tabs, an All / Male / Female switch, Random, Reset, Undo / Redo, presets and save slots. One theme asset sets colors, font and shapes; three example themes are included.</li>
             <li><strong>5 languages</strong> - English, Korean, Japanese, Chinese and Spanish, with a Text Table for your own text.</li>
           </ul>
-          <p class="note" style="margin:14px 0 0">Projects made with 1.0 keep working: existing prefabs, presets and UI scenes load unchanged. Version 1.1 comes to the Unity Asset Store after Unity's review.</p>
+          <p class="note" style="margin:14px 0 0">Projects made with 1.0 keep working: existing prefabs, presets and UI scenes load unchanged.</p>
           <div class="actions">
-            <a class="button" href="ai-customizer-demo/">Try the 1.1 demo</a>
+            <a class="button" href="bodymorph-demo/">Try the live demo</a>
           </div>
         </article>
       </div>
@@ -101,18 +114,19 @@
         <p class="lead">Tools we build for Unity developers.</p>
 
         <article class="product">
-          <h3>AI Customizer</h3>
+          <h3>BodyMorph</h3>
           <p class="tag">Unity tool - Runtime character body customization</p>
-          <p>Turns a rigged character into a customizable one in a single click. Players adjust height, chest, waist, hips, head and jaw with auto-generated sliders, and equipped outfits stretch together with the body.</p>
+          <p>A pure C# skeleton and skin-weight customizer. It turns a rigged character into a customizable one in a single click: players reshape body and face with sliders in the game, and equipped outfits follow. Formerly AI Customizer.</p>
           <ul>
             <li>One-click editor pipeline: drop a character, press Run, get a ready-to-use prefab.</li>
-            <li>Skeleton-hierarchy analysis in pure C#: no server, no ML model, no GPU warm-up (11.9 ms for a 57-bone character).</li>
+            <li>Lightweight: plain C# scripts that analyze a character in milliseconds, with no extra packages to install.</li>
+            <li>Detail controls, morph groups and generated body shapes for chest, belly, abs, glutes and hips.</li>
             <li>Works with Humanoid and Generic rigs, including Mixamo naming.</li>
             <li>Outfit fitting and a Skin Weight Transfer tool for unrigged clothing.</li>
-            <li>Auto-generated runtime slider UI with JSON preset save/load; runs in builds.</li>
+            <li>Themed in-game UI in 5 languages with presets, save slots, Random and Undo / Redo.</li>
           </ul>
           <div class="actions">
-            <a class="button" href="ai-customizer-demo/">Try the live demo</a>
+            <a class="button" href="bodymorph-demo/">Try the live demo</a>
             <span class="note">Runs in your browser (WebGL, about 21 MB).</span>
           </div>
         </article>
